@@ -28,12 +28,11 @@ window.LECTURE = {
       image: { src: "assets/xmas-ball.jpg", alt: "크리스마스트리에 달린 빨간 볼 장식" }
     },
     {
-      type: "compare",
+      type: "concept",
       label: "저는요",
       title: "안녕하세요, **정벅**이에요",
-      left: { title: "인스타그램", items: ["@jungbucks"] },
-      right: { title: "블로그", items: ["blog.naver.com/kachu_t"] },
-      note: "블로그는 2021년 11월, 임용 2차 때부터 쓰고 있어요."
+      body: "현장에서 AI를 써 보고 **될 일과 안 될 일**을 가려 주는 정보교사예요.\n\n- 인스타 @jungbucks\n- 교육 자료 @jb.docs_\n- 블로그 blog.naver.com/kachu_t",
+      image: { src: "assets/my-insta.png", alt: "정벅 인스타그램 프로필 화면" }
     },
     {
       type: "concept",

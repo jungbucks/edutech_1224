@@ -429,6 +429,8 @@ body.present .fbar span{font-size:30px}
 .fig img[src*="xmas-star"]{object-position:35% 50%}
 /* 한 방 장: 배지도 설명도 없는 cover 는 한마디를 화면 가득 */
 body.present .cover:not(:has(.badge)) h1{font-size:330px;line-height:1.1;text-align:center;white-space:nowrap}
+/* 소개 장: 프로필 캡처를 글과 반반으로 크게 */
+body.present .concept-body.has-img:has(img[src*="my-insta"]){grid-template-columns:1.15fr .85fr}
 
 /* ---------- 반응형 ---------- */
 @media (max-width:900px){
