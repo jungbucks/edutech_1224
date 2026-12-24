@@ -28,6 +28,14 @@ window.LECTURE = {
       image: { src: "assets/xmas-ball.jpg", alt: "크리스마스트리에 달린 빨간 볼 장식" }
     },
     {
+      type: "compare",
+      label: "저는요",
+      title: "안녕하세요, **정벅**이에요",
+      left: { title: "인스타그램", items: ["@jungbucks"] },
+      right: { title: "블로그", items: ["blog.naver.com/kachu_t"] },
+      note: "블로그는 2021년 11월, 임용 2차 때부터 쓰고 있어요."
+    },
+    {
       type: "concept",
       label: "오늘의 목표",
       title: "나무와 숲, **그 중간쯤에서** 보기",
